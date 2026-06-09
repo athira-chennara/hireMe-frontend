@@ -1,0 +1,567 @@
+/* dashboard page */
+.main-content-container {
+	flex: 1;
+	height: 100vh;
+	overflow-y: scroll;
+}
+.main-head-container {
+	padding: 38px 32px;
+	border-bottom: 1px solid #d6ddeb;
+}
+.main-head-text {
+	font-size: 32px;
+	color: #25324b;
+	font-weight: bold;
+}
+.greating-container {
+	padding: 32px;
+}
+.greating-text {
+	font-size: 20px;
+	color: #25324b;
+	font-weight: bold;
+	margin-bottom: 8px;
+}
+.sub-greating-text {
+	font-size: 14px;
+	color: #7c8493;
+}
+.job-summary-container {
+	gap: 24px;
+	display: flex;
+	padding: 0 32px;
+}
+.job-detailed-container {
+	gap: 24px;
+	display: flex;
+	flex-direction: column;
+}
+.job-detailed-card {
+	padding: 12px 24px;
+	border: 1px solid #d6ddeb;
+}
+.job-card-title {
+	color: #25324b;
+	font-size: 18px;
+	margin-top: 8px;
+	font-weight: 600;
+}
+.job-card-number {
+	font-size: 52px;
+	color: #25324b;
+	font-weight: bolder;
+}
+.job-status-container {
+	display: flex;
+	padding: 28px 24px;
+	flex-direction: column;
+	border: 1px solid #d6ddeb;
+	justify-content: space-between;
+}
+.job-status-head-text {
+	font-size: 18px;
+	font-weight: 600;
+	color: #25324b;
+}
+.progress-container {
+	gap: 24px;
+	display: flex;
+	align-items: center;
+}
+.progress-details {
+	gap: 10px;
+	display: flex;
+	flex-direction: column;
+}
+.progress-detail-container {
+	gap: 16px;
+	display: flex;
+	align-items: center;
+}
+.bar-container {
+	width: 20px;
+	height: 20px;
+	border-radius: 4px;
+	background-color: #4640de;
+}
+.bar-detail-text {
+	font-size: 18px;
+	color: #25324b;
+	font-weight: bold;
+}
+.bar-text {
+	font-size: 16px;
+	margin-top: 4px;
+	color: #7c8493;
+	font-weight: lighter;
+}
+.application-history-container {
+	margin: 32px;
+	border: 1px solid #d6ddeb;
+}
+.recernt-application-title-text {
+	font-size: 20px;
+	color: #25324b;
+	font-weight: 600;
+	padding: 24px 24px 32px;
+}
+.history-list {
+	border-top: 1px solid #d6ddeb;
+	padding: 24px;
+}
+.list-container {
+	gap: 83.33px;
+	padding: 24px;
+	display: grid;
+	cursor: pointer;
+	border-radius: 10px;
+	align-items: center;
+	grid-template-columns: 3fr 1fr 1fr 0.2fr;
+}
+.cmpny-detail-container {
+	gap: 16px;
+	display: flex;
+	align-items: center;
+}
+.cmpny-logo-img {
+	width: 64px;
+	height: 64px;
+	background-color: #7c8493;
+}
+.cmpny-detail {
+}
+.cmpny-title-text {
+	font-size: 16px;
+	color: #25324b;
+	font-weight: 600;
+	margin-bottom: 6px;
+}
+.cmpny-sub-container {
+	gap: 0 8px;
+	display: flex;
+	align-items: center;
+}
+.cmpny-sub-text {
+	font-size: 14px;
+	color: #25324b;
+	font-weight: normal;
+}
+.dot {
+	width: 4px;
+	height: 4px;
+	border-radius: 100%;
+	background-color: #a8adb7;
+}
+.date-applied-container {
+}
+.date-applied-title-text {
+	font-size: 14px;
+	color: #25324b;
+	font-weight: 500;
+	margin-bottom: 6px;
+}
+.date-applied-text {
+	font-size: 14px;
+	color: #25324b;
+	font-weight: 300;
+}
+.status-container {
+	font-size: 14px;
+	font-weight: 500;
+	padding: 8px 14px;
+	width: fit-content;
+	border-radius: 100px;
+}
+.in-review {
+	color: #ffb836;
+	border: 1px solid #ffb836;
+}
+.short-listed {
+	color: #4640de;
+	border: 1px solid #4640de;
+}
+.declined {
+	color: #ff6550;
+	border: 1px solid #ff6550;
+}
+
+/* message page */
+.message-container {
+	flex: 1;
+	display: flex;
+	height: 100vh;
+	align-items: center;
+	justify-content: center;
+}
+.message-soon-text {
+	font-size: 20px;
+	color: #25324b;
+	font-weight: 600;
+}
+
+/* application page */
+.application-tabs {
+	height: 80px;
+	display: flex;
+	padding: 0 32px;
+	align-items: end;
+	font-size: 16px;
+	font-weight: 600;
+}
+.application-content {
+	overflow-y: auto;
+	height: calc(100vh - 80px);
+}
+
+/* FindJobs page */
+.job-main-content-container {
+	flex: 1;
+	height: 100vh;
+}
+.search-filter-main-container {
+	gap: 30px;
+	display: flex;
+	padding: 32px;
+	height: 100px;
+	justify-content: flex-end;
+}
+.job-search-input {
+	gap: 10px;
+	display: flex;
+	align-items: center;
+}
+.job-filter-select {
+	width: 200px;
+}
+.sort-text {
+	font-size: 13px;
+	color: #7c8493;
+}
+.find-job-container {
+	gap: 30px;
+	padding: 32px;
+	display: flex;
+	overflow-y: scroll;
+	flex-direction: column;
+	height: calc(100vh - 101px);
+}
+.find-job-card {
+	padding: 24px;
+	display: flex;
+	align-items: center;
+	border: 1px solid #d6ddeb;
+	justify-content: space-between;
+}
+.job-card-left {
+	flex: 1;
+	gap: 24px;
+	display: flex;
+	cursor: pointer;
+}
+.job-card-cmpny-image {
+	width: 64px;
+	height: 64px;
+	border: 1px solid blue;
+}
+.job-card-left-details {
+	gap: 8px;
+	display: flex;
+	flex-direction: column;
+}
+.job-card-head-text {
+	font-size: 16px;
+	color: #25324b;
+	font-weight: 600;
+}
+.job-card-place-text {
+	font-size: 12px;
+	color: #7c8493;
+	text-transform: capitalize;
+}
+.job-card-applay-btn {
+	width: 164px;
+	height: 50px;
+	color: white;
+	border-radius: 0;
+	background-color: #4640de;
+}
+.no-data-image {
+	height: 500px;
+	align-self: center;
+}
+.no-data-background {
+	background-color: #f5f5e6;
+}
+
+/* JobSinglePage  */
+
+.header-container {
+	display: flex;
+	padding: 32px;
+	height: 100px;
+	align-items: center;
+	justify-content: space-between;
+}
+.left-header {
+	gap: 14px;
+	display: flex;
+	align-items: center;
+}
+.left-header h1 {
+	font-size: 22px;
+	font-weight: 700;
+	color: #25324b;
+}
+.content {
+	gap: 32px;
+	display: grid;
+	padding: 32px;
+	grid-template-columns: 2fr 1fr;
+}
+.left-content {
+	gap: 40px;
+	display: flex;
+	flex-direction: column;
+}
+.section h2 {
+	font-size: 20px;
+	color: #25324b;
+	margin-bottom: 16px;
+}
+.section p {
+	font-size: 15px;
+	color: #515b6f;
+	line-height: 1.8;
+}
+.section li {
+	gap: 8px;
+	display: flex;
+	align-items: flex-start;
+}
+.section li > p {
+	flex: 1;
+	display: flex;
+	font-size: 15px;
+	color: #515b6f;
+	line-height: 1.8;
+}
+.check-icon {
+	color: #22c55e;
+	margin-top: 5px;
+}
+.sidebar {
+	gap: 20px;
+	display: flex;
+	flex-direction: column;
+}
+.card {
+}
+.card h3 {
+	font-size: 20px;
+	color: #25324b;
+	margin-bottom: 32px;
+}
+.info-row {
+	display: flex;
+	color: #515b6f;
+	margin-bottom: 22px;
+	justify-content: space-between;
+}
+.info-row strong {
+	color: #25324b;
+}
+.skills {
+	display: flex;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+.skills span {
+	font-size: 14px;
+	color: #4f46e5;
+	padding: 10px 14px;
+	background: #eef2ff;
+}
+
+/* modal data */
+.modal-main-container {
+	height: 600px;
+	overflow-y: scroll;
+	border-radius: 10px;
+	scrollbar-width: none;
+}
+.modal-input {
+	height: 500px;
+	margin-bottom: 20px;
+}
+.modal-input-label {
+	margin-bottom: 8px;
+}
+
+/* UserProfile page */
+.profile-page {
+	gap: 24px;
+	padding: 30px;
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	height: 100vh;
+	overflow-y: scroll;
+	flex: 1;
+}
+.left-side {
+	gap: 24px;
+	display: flex;
+	flex-direction: column;
+}
+.right-side {
+	height: 100vh;
+}
+.profile-card {
+	overflow: hidden;
+	border-radius: 12px;
+	border: 1px solid #e2e8f0;
+}
+.cover-image {
+	height: 140px;
+	background: linear-gradient(135deg, #f5d0fe, #7c3aed);
+}
+.profile-content {
+	gap: 20px;
+	padding: 32px;
+	display: flex;
+	align-items: center;
+}
+.profile-image {
+	width: 180px;
+	height: 180px;
+	object-fit: cover;
+	margin-top: -150px;
+	border-radius: 100px;
+	border: 12px solid white;
+}
+.profile-info h2 {
+	font-size: 32px;
+	color: #25324b;
+	margin-bottom: 8px;
+}
+.role {
+	color: #64748b;
+	margin-bottom: 10px;
+}
+.location {
+	gap: 8px;
+	display: flex;
+	color: #64748b;
+	align-items: center;
+	margin-bottom: 14px;
+}
+.edit-btn {
+	cursor: pointer;
+	color: #4f46e5;
+	font-weight: 600;
+	margin-left: auto;
+	padding: 12px 22px;
+	border-radius: 8px;
+	border: 1px solid #6366f1;
+}
+.section-card {
+	padding: 24px;
+}
+.section-header {
+	display: flex;
+	align-items: center;
+	margin-bottom: 16px;
+	justify-content: space-between;
+}
+.section-header h3 {
+	font-size: 22px;
+	color: #25324b;
+}
+.description {
+	color: #64748b;
+	line-height: 1.8;
+}
+.experience-item {
+	padding: 22px 0;
+	border-top: 1px solid #e2e8f0;
+}
+.experience-top {
+	display: flex;
+	justify-content: space-between;
+}
+.experience-top h4 {
+	font-size: 20px;
+	color: #25324b;
+	margin-bottom: 8px;
+}
+.span-p {
+	display: block;
+	color: #64748b;
+	margin-bottom: 6px;
+}
+.p-location {
+	font-size: 16px;
+	color: #94a3b8;
+}
+.exp-desc {
+	font-size: 16px;
+	margin-top: 16px;
+	color: #475569;
+	line-height: 1.7;
+}
+.skills {
+	gap: 12px;
+	display: flex;
+	flex-wrap: wrap;
+}
+.p-skills {
+	gap: 10px;
+	display: flex;
+	cursor: pointer;
+	font-size: 14px;
+	color: #4f46e5;
+	padding: 10px 16px;
+	border-radius: 8px;
+	align-items: center;
+	background: #eef2ff;
+}
+.skill-actions {
+	gap: 10px;
+	display: flex;
+}
+.sidebar-card {
+	padding: 24px;
+	margin-bottom: 28px;
+}
+.detail-item {
+	gap: 14px;
+	display: flex;
+	color: #64748b;
+	margin-bottom: 24px;
+	align-items: center;
+}
+.profile-img {
+	width: 100%;
+	height: 300px;
+	object-fit: contain;
+}
+.detail-item span {
+	display: block;
+	font-size: 14px;
+	margin-bottom: 4px;
+}
+.detail-item p {
+	color: #1e293b;
+	font-weight: 500;
+}
+.icon-btn {
+	width: 40px;
+	height: 40px;
+	display: flex;
+	padding: 10px;
+	cursor: pointer;
+	border-radius: 8px;
+	background: white;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid #e2e8f0;
+}

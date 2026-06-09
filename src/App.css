@@ -1,0 +1,9 @@
+.main-container {
+	display: flex;
+	height: 100vh;
+}
+.main-container-new {
+	display: flex;
+	height: 100vh;
+	flex-direction: column;
+}

@@ -1,0 +1,43 @@
+.navigation-container {
+	display: flex;
+	padding: 14px 0;
+	align-items: center;
+	justify-content: space-between;
+}
+.logo-container {
+	gap: 48px;
+	display: flex;
+	width: fit-content;
+	align-items: center;
+}
+.logo-text {
+	cursor: pointer;
+	font-size: 24px;
+	color: #3f39f0;
+}
+.logo-text span {
+	color: rgba(69, 64, 222, 0.779);
+}
+.menu-item-text {
+	width: 400px;
+}
+
+.menu-item-container {
+	gap: 16px;
+	display: flex;
+	align-items: center;
+}
+.login-btn {
+	height: 50px;
+	font-size: 16px;
+	color: #4640de;
+	font-weight: bold;
+}
+.divider {
+	height: 40px;
+	border-left: 2px solid #d6ddeb;
+}
+.login-btn-active {
+	color: white;
+	background-color: #4640de;
+}
